@@ -90,7 +90,7 @@ The supplied control is the course's v1.1.0 baseline (`c548e59d…0905a`).
 - `result_*.json`: the course's result metadata for each run.
 - `step4/<run>/`: training log (`metrics.jsonl`), validation and benchmark outputs, the control re-score on the same machine, data hash checks, checkpoint hash. `step4_validation_curves.csv` holds the 74 scheduled validations of every run and of the supplied control.
 - `control_s1338/`: the same files for the exploratory second control seed.
-- `step5/`: bigram-frequency bins, hash collisions, knock-out results, bigram counts.
-- `pilots/`: training logs of the 0.4B-token pilots (P1-P3).
+- `step5/`: per-token CE summaries for all four models, bigram-frequency bins, hash collisions, knock-out results, bigram counts. The per-token `.npy` arrays are not included; their SHA256 are in the technical report's artifact index.
+- `pilots/`: training logs of the 0.4B-token pilots P1-P3. The P0 log (control, seed 1337) is not included; its final CE (3.412861 at 399,769,600 tokens) is given in the proposal and the technical report.
 
 All numbers are development-set results on the course's public validation file.
